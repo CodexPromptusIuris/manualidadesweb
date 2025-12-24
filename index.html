@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Manualidades Botonería Temuco</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+<header class="hero">
+  <img src="images/logo.png" class="logo">
+  <h1>Manualidades Botonería Temuco</h1>
+  <p>Insumos y creatividad</p>
+</header>
+
+<section class="catalogo">
+  <h2>Catálogo</h2>
+  <div id="productos" class="grid"></div>
+</section>
+
+<section class="carro">
+  <h2>🛒 Carro de Compras</h2>
+  <div id="carrito"></div>
+  <button onclick="pagar()">Pagar con MercadoPago</button>
+</section>
+
+<section class="mapa">
+  <h2>📍 Ubicación</h2>
+  <iframe src="https://www.google.com/maps?q=Temuco&output=embed"></iframe>
+</section>
+
+<footer>© 2025 Manualidades Botonería Temuco</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
